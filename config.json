@@ -1,0 +1,9 @@
+{
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 587,
+  "email": "wg.translating@gmail.com",
+  "password": "gzpm wagb kasb lxxy",
+  "subject": "Job Opportunity",
+  "message": "Hello {name}, we have an opportunity for you.",
+  "delay_seconds": 5
+}

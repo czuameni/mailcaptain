@@ -1,0 +1,44 @@
+# Instrukcja — MailCaptain
+
+## 1. Dane wejściowe
+
+MailCaptain korzysta z pliku:
+
+```
+Processor X/processor/output/merged_cleaned.csv
+```
+
+---
+
+## 2. Konfiguracja
+
+Ustaw w `config.json`:
+
+* email
+* app password
+* treść wiadomości
+
+---
+
+## 3. Uruchomienie
+
+```
+python mailer.py
+```
+
+---
+
+## 4. Wynik
+
+* wysłane maile
+* `data/report.csv`
+* `log.txt`
+* `errors.txt`
+
+---
+
+## 5. Najczęstsze użycie
+
+* kampanie mailingowe
+* rekrutacja
+* outreach
